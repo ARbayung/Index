@@ -1,0 +1,62 @@
+[
+      {
+        "id": 1,
+        "title": "SinclairLondon",
+        "subtitle": "Start-up Luxury",
+        "image": "/images/hero-sinclairlondon.png",
+        "role": "intern developer",
+        "overview": "I worked with a small fashion start-up to revamp their loyalty programme on Shopify. My main focus was improving user engagement through a redesigned rewards experience and integrating Smile.io with Klaviyo for automated tier-based emails.",
+        "tools": "Shopify, Klaviyo, Smile.io",
+        "link": "/projectpage/0",
+        "challange": "Their loyalty page was a static poster with no interactivity or integration between systems.",
+        "process": [
+          "Researched loyalty strategies in luxury fashion.",
+          "Designed interactive concepts for the loyalty page.",
+          "Integrated Smile.io and Klaviyo using Liquid code.",
+          "Created a custom profile section to display points and tiers."
+        ],
+        "outcome": "The revamped loyalty experience increased user engagement and automated the reward flow. I also gained hands-on experience in Shopify customisation, third-party integrations, and UX-driven design.",
+        "mockup": "/images/mockup-sinclairlondon.png",
+        "client": "Loyalty programme redesign"
+    },
+      {
+        "id": 2,
+        "title": "recipe finder",
+        "subtitle": "Start-up Luxury",
+        "image": "/images/hero-sinclairlondon.png",
+        "role": "intern developer",
+        "overview": "I worked with a small fashion start-up to revamp their loyalty programme on Shopify. My main focus was improving user engagement through a redesigned rewards experience and integrating Smile.io with Klaviyo for automated tier-based emails.",
+        "tools": "Shopify, Klaviyo, Smile.io",
+        "link": "/projectpage/1",
+        "challange": "Their loyalty page was a static poster with no interactivity or integration between systems.",
+        "process": [
+          "Researched loyalty strategies in luxury fashion.",
+          "Designed interactive concepts for the loyalty page.",
+          "Integrated Smile.io and Klaviyo using Liquid code.",
+          "Created a custom profile section to display points and tiers."
+        ],
+        "outcome": "The revamped loyalty experience increased user engagement and automated the reward flow. I also gained hands-on experience in Shopify customisation, third-party integrations, and UX-driven design.",
+        "mockup": "/images/mockup-sinclairlondon.png",
+        "client": "Recipe Finder API integration"
+    },
+    {
+        "id": 3,
+        "title": "Dashboard creation",
+        "subtitle": "Start-up Luxury",
+        "image": "/images/hero-sinclairlondon.png",
+        "role": "intern developer",
+        "overview": "I worked with a small fashion start-up to revamp their loyalty programme on Shopify. My main focus was improving user engagement through a redesigned rewards experience and integrating Smile.io with Klaviyo for automated tier-based emails.",
+        "tools": "Shopify, Klaviyo, Smile.io",
+        "link": "/projectpage/2",
+        "challange": "Their loyalty page was a static poster with no interactivity or integration between systems.",
+        "process": [
+          "Researched loyalty strategies in luxury fashion.",
+          "Designed interactive concepts for the loyalty page.",
+          "Integrated Smile.io and Klaviyo using Liquid code.",
+          "Created a custom profile section to display points and tiers."
+        ],
+        "outcome": "The revamped loyalty experience increased user engagement and automated the reward flow. I also gained hands-on experience in Shopify customisation, third-party integrations, and UX-driven design.",
+        "mockup": "/images/mockup-sinclairlondon.png",
+        "client": "It support Dashboard"
+    }
+]
